@@ -1,0 +1,89 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background: #0d6efd;
+            color: #fff;
+        }
+
+        header img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        header h1 {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0 auto;
+        }
+
+        /* VISI & MISI */
+        .visi-section, .misi-section {
+            padding: 30px;
+            margin: 20px;
+            border-radius: 15px;
+            color: #fff;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .visi-section {
+            background-image: url('/backgrou misi.jpg');
+        }
+
+        .misi-section {
+            background-image: url('/backgroud misi.jpg');
+        }
+
+        table {
+            background: rgba(0,0,0,0.5);
+            color: #fff;
+        }
+
+        /* KEGIATAN */
+        .kegiatan-container {
+            padding: 20px;
+        }
+
+        .kegiatan-item {
+            margin-bottom: 20px;
+            background: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .kegiatan-item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .keterangan {
+            text-align: center;
+            padding-top: 5px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #212529;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer i {
+            font-size: 25px;
+            margin: 0 10px;
+            color: #0d6efd;
+        }
+    

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SMA Muhammadiyah Jayapura - Fasilitas Sekolah</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="pasilitas.css">
+   <!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Header & Nav Dropdown</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="pasilitas.css">
+ </div>
+<header>
+    <div class="header-left">
+      <h1>SMA Muhammadiyah Jayapura</h1>
+    </div>
+    <div class="header-right">
+      <img src="logo_ islam.png" alt="Logo Bulat Kanan">
+    </div>
+  </header>
+  <style>
+    /* Custom Buttons */
+.btn-orange {
+  background-color: orange;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-orange:hover {
+  background-color: #ff6600;
+  transform: scale(1.05);
+}
+    /* Reset dasar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Header */
+    header {
+      background-color: #1c20eb; /* Biru tua */
+      color: white;
+      display: flex;
+      justify-content: space-between; /* kiri & kanan */
+      align-items: center;
+      padding: 7px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    /* Kiri: Judul atau menu */
+    .header-left h1 {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    /* Kanan: Logo bulat */
+    .header-right img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .header-right img:hover {
+      transform: scale(1.1);
+    }
+    
+.navbar-nav .nav-link:hover {
+  color: orange !important;
+}
+  </style>
+</head>
+<body>
+
+  
+
+ 
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="brand">
+        <header>
+   
+ 
+       
+        <!-- Menu kiri -->
+      <nav class="menu-left">
+        <a href="#">Home</a>
+        <a href="#">kantin</a>
+        <a href="#">perpustakaan</a>
+        <a href="#">leb komputer</a>
+      </nav>
+   <!-- Menu kanan (dropdown fasilitas) -->
+      <div class="nav-right">
+        <div class="dropdown-wrap">
+          <button id="fasilitasBtn" class="btn">Fasilitas ▾</button>
+          <div id="fasilitasMenu" class="dropdown">
+            <button class="facility-btn" data-name="kantin">
+              <div class="facility-icon">K</div>
+              <div>
+                <div class="facility-label">Kantin</div>
+                <div class="facility-desc">Makanan & Minuman</div>
+              </div>
+            </button>
+            <button class="facility-btn" data-name="piket">
+              <div class="facility-icon">P</div>
+              <div>
+                <div class="facility-label">Piket</div>
+                <div class="facility-desc">Jadwal piket harian</div>
+              </div>
+            </button>
+            <button class="facility-btn" data-name="lab-komputer">
+              <div class="facility-icon">L</div>
+              <div>
+                <div class="facility-label">Lab Komputer</div>
+                <div class="facility-desc">PC, jaringan, software</div>
+              </div>
+            </button>
+            <button class="facility-btn" data-name="perpustakaan">
+              <div class="facility-icon">P</div>
+              <div>
+                <div class="facility-label">Perpustakaan</div>
+                <div class="facility-desc">Katalog & ruang baca</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h2>SELAMAT DATANG DI SMA MUHAMMADIYAH JAYAPURA</h2>
+    <p>selamat melihat pasilitas kami <strong>Fasilitas</strong> sekolah yang pasilitasnya yang paling</p>
+    <div id="output"></div>
+  </main>
+
+  <script>
+    const btn = document.getElementById('fasilitasBtn');
+    const menu = document.getElementById('fasilitasMenu');
+    const output = document.getElementById('output');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('show');
+    });
+
+    document.addEventListener('click', e => {
+      if (!menu.contains(e.target) && !btn.contains(e.target)) {
+        menu.classList.remove('show');
+      }
+    });
+
+    document.querySelectorAll('.facility-btn').forEach(b => {
+      b.addEventListener('click', () => {
+        const name = b.dataset.name;
+        output.style.display = 'block';
+        output.innerHTML = `<strong>Anda memilih:</strong> ${name.replace(/-/g,' ')}`;
+        menu.classList.remove('show');
+      });
+    });
+  </script>
+
+  <!-- SECTION FASILITAS -->
+  <section class="container">
+    <h1 class="section-title">Fasilitas Sekolah</h1>
+    <div class="grid">
+      <div class="card">
+        <img src="ruangan kelas.png" alt="Ruang Kelas">
+        <div class="card-content">
+          <h3>Ruang Kelas</h3>
+          <p>Jumlah ruang kelas, kapasitas, kondisi, dan foto ruang belajar.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+
+      <div class="card">
+        <img src="ruanganleb.jpg" alt="Laboratorium Komputer">
+        <div class="card-content">
+          <h3>Laboratorium Komputer</h3>
+          <p>Fasilitas komputer, koneksi internet, dan perangkat lengkap.</p>
+        </div>
+        <button>
+          <a href="leb_komputer.html"><button>lihat leb komputer Selengkapnya</button></a>
+        </button>
+        
+       
+      </div>
+
+      <div class="card">
+        <img src="pondok baca buku.jpg" alt="Perpustakaan">
+        <div class="card-content">
+          <h3>pondok lokasi baca buku</h3>
+          <p>Lokasi strategis, sangat bagus tempat sejuk dan menikmati anggin .</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?dormitory" alt="Asrama">
+        <div class="card-content">
+          <h3>Asrama / Tempat Tinggal Siswa</h3>
+          <p>Informasi kamar, fasilitas penunjang, dan tata tertib asrama.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?hospital-room" alt="UKS">
+        <div class="card-content">
+          <h3>UKS (Unit Kesehatan Sekolah)</h3>
+          <p>Fasilitas kesehatan dan obat-obatan untuk siswa dan guru.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION FASILITAS -->
+  <section class="container">
+    <h1 class="section-title">Fasilitas Sekolah</h1>
+    <div class="grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?classroom" alt="Ruang Kelas">
+        <div class="card-content">
+          <h3>Ruang Kelas</h3>
+          <p>Jumlah ruang kelas, kapasitas, kondisi, dan foto ruang belajar.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?computer-lab" alt="Laboratorium Komputer">
+        <div class="card-content">
+          <h3>Laboratorium Komputer</h3>
+          <p>Fasilitas komputer, koneksi internet, dan perangkat lengkap.</p>
+        </div>
+        <button>
+          <a href="leb_komputer.html"><button>lihat leb komputer Selengkapnya</button></a>
+        </button>
+        
+       
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?library" alt="Perpustakaan">
+        <div class="card-content">
+          <h3>Perpustakaan Sekolah</h3>
+          <p>Lokasi strategis, koleksi buku lengkap, digital dan cetak.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?dormitory" alt="Asrama">
+        <div class="card-content">
+          <h3>Asrama / Tempat Tinggal Siswa</h3>
+          <p>Informasi kamar, fasilitas penunjang, dan tata tertib asrama.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?hospital-room" alt="UKS">
+        <div class="card-content">
+          <h3>UKS (Unit Kesehatan Sekolah)</h3>
+          <p>Fasilitas kesehatan dan obat-obatan untuk siswa dan guru.</p>
+        </div>
+        <button>Lihat Selengkapnya</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Teknologi</h4>
+        <div class="footer-icons">
+          <i class="fab fa-html5"></i>
+          <i class="fab fa-css3-alt"></i>
+          <i class="fab fa-js"></i>
+          <i class="fab fa-php"></i>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Media Sosial</h4>
+        <div class="footer-icons">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-whatsapp"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Kontak</h4>
+        <ul>
+          <li><i class="fas fa-envelope"></i> info@sma-muhjayapura.sch.id</li>
+          <li><i class="fas fa-phone"></i> (0967) 123456</li>
+          <li><i class="fas fa-map-marker-alt"></i> Jayapura, Papua</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 SMA Muhammadiyah Jayapura. Dibuat dengan ❤️ oleh Tim IT Sekolah.
+    </div>
+  </footer>
+
+</body>
+</html>

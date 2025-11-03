@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Instansi - Nama Instansi</title>
+  <meta name="description" content="Halaman profil instansi sederhana - header, profil, layanan, kontak, footer">
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --primary:#0b74da;
+      --dark:#0b2a44;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --accent:#06b6d4;
+      --radius:12px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--dark);line-height:1.5}
+
+    /* Header */
+    .topbar{background:linear-gradient(90deg,var(--primary),#2ea3f7);color:white;padding:8px 16px;font-size:14px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;background:transparent}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:10px;background:white;display:flex;align-items:center;justify-content:center;color:var(--primary);font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(11,39,68,0.12)}
+    nav{display:flex;gap:14px;align-items:center}
+    .btn{background:var(--primary);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .nav-link{color:var(--dark);text-decoration:none;padding:8px 12px;border-radius:8px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;padding:36px 24px;max-width:1100px;margin:18px auto}
+    .hero-card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:0 6px 20px rgba(11,39,68,0.06)}
+    .hero h1{margin:0 0 8px;font-size:28px}
+    .hero p{margin:0 0 18px;color:var(--muted)}
+    .stats{display:flex;gap:12px;margin-top:8px}
+    .stat{background:linear-gradient(180deg,#fff, #f3f7fb);padding:12px;border-radius:10px;flex:1;text-align:center}
+    .stat strong{display:block;font-size:20px}
+
+    /* Sections */
+    .section{max-width:1100px;margin:18px auto;padding:0 24px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,39,68,0.05)}
+
+    /* Footer */
+    footer{background:#071020;color:#cfe9ff;padding:28px 24px;margin-top:28px}
+    .footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;max-width:1100px;margin:0 auto}
+    .small{font-size:13px;color:#d7eafc}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .footer-grid{grid-template-columns:1fr}
+      nav{display:none}
+      .mobile-nav{display:flex}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    /* Simple utilities */
+    .center{text-align:center}
+    .muted{color:var(--muted)}
+    .mt-8{margin-top:8px}
+    .mb-8{margin-bottom:8px}
+
+    /* Mobile menu */
+    .mobile-btn{display:none}
+    @media (max-width:900px){.mobile-btn{display:inline-flex;align-items:center;padding:8px 10px;background:var(--primary);color:white;border-radius:8px}}
+    .mobile-menu{display:none;background:var(--card);position:absolute;right:20px;top:82px;padding:12px;border-radius:10px;box-shadow:0 10px 30px rgba(11,39,68,0.12)}
+    .mobile-menu a{display:block;padding:8px 10px;color:var(--dark);text-decoration:none;border-radius:6px}
+    .show{display:block}
+  </style>
+</head>
+<body>
+  <div class="topbar">Profil Resmi Instansi • Alamat: Jl. Contoh No.123 • Telepon: (021) 123-4567</div>
+
+  <header>
+    <div class="brand">
+      <div class="logo">PI</div>
+      <div>
+        <div style="font-weight:700">Nama Instansi</div>
+        <div class="muted" style="font-size:13px">Visi singkat atau tagline instansi</div>
+      </div>
+    </div>
+
+    <nav>
+      <a class="nav-link" href="#profil">Profil</a>
+      <a class="nav-link" href="#layanan">Layanan</a>
+      <a class="nav-link" href="#kontak">Kontak</a>
+      <a class="btn" href="#">Masuk</a>
+    </nav>
+
+    <button class="mobile-btn" id="mobileBtn">Menu ▾</button>
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#profil">Profil</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#kontak">Kontak</a>
+      <a href="#">Masuk</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Selamat Datang di Nama Instansi</h1>
+        <p>Deskripsi singkat tentang instansi: sejarah, tujuan, dan layanan utama. Buat beberapa kalimat singkat yang menjelaskan siapa Anda dan apa yang Anda lakukan.</p>
+
+        <div class="stats">
+          <div class="stat"><strong>20+</strong><span class="muted">Unit Kerja</span></div>
+          <div class="stat"><strong>10.000+</strong><span class="muted">Pengguna Terlayani</span></div>
+          <div class="stat"><strong>50+</strong><span class="muted">Kegiatan Tahunan</span></div>
+        </div>
+
+        <div class="mt-8">
+          <a class="btn" href="#kontak">Hubungi Kami</a>
+        </div>
+      </div>
+
+      <aside>
+        <div class="hero-card">
+          <h3 class="center">Info Cepat</h3>
+          <p class="center muted">Jam Operasional: Senin–Jumat 08:00–16:00</p>
+          <hr>
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <div style="flex:1">
+              <img src="awal pengantaran magang.jpg" style="width:9cm;height:9cm;object-fit:cover;border-radius:10px;""Foto instansi" style="width:100%;border-radius:8px;display:block">
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="profil" class="section">
+      <h2>Profil Singkat</h2>
+      <div class="mt-8 card">
+        <img src="profil kepsek.jpeg" style="width:9cm;height:9cm;object-fit:cover;border-radius:10px;margin-bottom:12px;""Foto Profil" style="width:100%;border-radius:10px;margin-bottom:12px;">
+        <p>Berisi sejarah singkat instansi, misi, dan visi secara ringkas. Anda bisa menuliskan beberapa paragraf di sini yang menjelaskan latar belakang dan tujuan utama instansi.</p>
+      </div>
+    </section>
+
+    <section id="layanan" class="section">
+      <h2>Layanan Utama</h2>
+      <div class="mt-8 grid">
+        <div class="card">
+             <section id="profil" class="section">
+      <h2>Profil Singkat</h2>
+      <div class="mt-8 card">
+        <img src="foto penarikan.jpg" style="width:9cm;height:9cm;object-fit:cover;border-radius:10px;margin-bottom:12px;""Foto Profil" style="width:100%;border-radius:10px;margin-bottom:12px;">
+        <p>Berisi sejarah singkat instansi, misi, dan visi secara ringkas. Anda bisa menuliskan beberapa paragraf di sini yang menjelaskan latar belakang dan tujuan utama instansi.</p>
+      </div>
+    </section>
+          <h3>Layanan A</h3>
+          <p class="muted">Penjelasan singkat layanan A dan bagaimana masyarakat dapat mengaksesnya.</p>
+        </div>
+        <div class="card">
+          <h3>Layanan B</h3>
+          <p class="muted">Penjelasan singkat layanan B dan kontak atau link terkait.</p>
+        </div>
+        <div class="card">
+          <h3>Layanan C</h3>
+          <p class="muted">Penjelasan singkat layanan C dan jam operasional jika ada.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <h2>Kontak</h2>
+      <div class="mt-8 card">
+        <p><strong>Alamat:</strong> Jl. Contoh No.123, Kota — Provinsi</p>
+        <p><strong>Telepon:</strong> (021) 123-4567</p>
+        <p><strong>Email:</strong> info@instansi.example</p>
+        <form style="margin-top:12px" onsubmit="contactForm(event)">
+          <label for="name">Nama</label><br>
+          <input id="name" required style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid #e6eef8"><br>
+          <label for="message">Pesan</label><br>
+          <textarea id="message" required style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid #e6eef8" rows="4"></textarea><br>
+          <button class="btn" type="submit">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Nama Instansi</h3>
+        <p class="small">Melayani publik dengan transparan dan profesional.</p>
+      </div>
+      <div>
+        <h4>Link Cepat</h4>
+        <p class="small">Profil • Layanan • Kontak • Berita</p>
+      </div>
+      <div>
+        <h4>Hubungi</h4>
+        <p class="small">Email: info@instansi.example<br>Telepon: (021) 123-4567</p>
+      </div>
+    </div>
+    <div style="max-width:1100px;margin:18px auto;padding:0 24px;text-align:center;color:#bfdff9;font-size:13px">© " + new Date().getFullYear() + " Nama Instansi — Semua hak dilindungi</div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobileBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn.addEventListener('click', ()=>{
+      mobileMenu.classList.toggle('show');
+      const expanded = mobileMenu.classList.contains('show');
+      mobileMenu.setAttribute('aria-hidden', !expanded);
+    });
+
+    // Simple contact form handler (demo only)
+    function contactForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !message){ alert('Lengkapi nama dan pesan.'); return }
+      alert('Terima kasih, ' + name + '! Pesan Anda sudah kami terima (demo).');
+      document.getElementById('name').value='';
+      document.getElementById('message').value='';
+    }
+
+    // Set copyright year (fallback if script runs)
+    try{
+      const footerCopyright = document.querySelector('footer div[style*="new Date"]').textContent;
+    }catch(e){
+      // ignore
+    }
+  </script>
+</body>
+</html>

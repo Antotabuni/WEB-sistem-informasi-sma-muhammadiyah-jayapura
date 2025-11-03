@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #004aad;
+    color: white;
+}
+
+.logo {
+    width: 60px;
+    margin-right: 15px;
+}
+
+/* SECTION */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+/* BACKGROUND GAMBAR */
+.bg1 {
+    background: url("backgrudkurikulum1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.bg2 {
+    background: url("backgrudkurikulum2.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.bg3 {
+    background: url("backgrudkurikulum3.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.box {
+    background: rgba(0, 0, 0, 0.89);
+    margin: 10px auto;
+    padding: 15px;
+    width: 80%;
+    border-radius: 10px;
+    color: white;
+}
+
+/* GALERI FOTO */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.item img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.item p {
+    margin-top: 5px;
+    background: #0066cc;
+    color: white;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+.footer {
+    background: #002b5c;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.footer-col {
+    width: 30%;
+    text-align: center;
+}
